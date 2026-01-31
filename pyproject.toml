@@ -1,0 +1,18 @@
+[project]
+name = "smhi-vis"
+version = "0.1.0"
+authors = ["Love Billenius"]
+description = "Visualisera historisk väderdata från SMHI"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pandas>=3.0.0",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "pandas-stubs>=2.3.3.260113",
+    "types-requests>=2.32.4.20260107",
+]
